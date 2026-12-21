@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: skyserver-brain
+created: 2026-12-07T17:58:55+08:00

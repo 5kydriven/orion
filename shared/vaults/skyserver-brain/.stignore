@@ -1,0 +1,6 @@
+// Keep device-specific Obsidian settings and local trash off the other device.
+/.obsidian
+/.trash
+/.git
+.DS_Store
+Thumbs.db

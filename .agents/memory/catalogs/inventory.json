@@ -1,0 +1,340 @@
+{
+ "scanned_at": "2026-12-21T13:56:45.505105+08:00",
+ "ops_root": "/home/tagpuno619/homelab",
+ "host": {
+  "hostname": "orion",
+  "kernel": "7.0.14-35-pve",
+  "arch": "x86_64",
+  "python": "3.13.5",
+  "user": "tagpuno619",
+  "scanned_as_root": false,
+  "sudo_nopasswd": true,
+  "linux": true,
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "os_id": "debian",
+  "os_like": "",
+  "cpu_count": 4,
+  "cpu_model": "Intel(R) Core(TM) i5-3210M CPU @ 2.50GHz",
+  "mem_total": 8227381248,
+  "mem_available": 4661829632,
+  "uptime_days": 0.1,
+  "virtualization": "none",
+  "timezone": "Asia/Manila",
+  "init": "systemd",
+  "package_managers": [
+   "apt-get"
+  ],
+  "reboot_required": false,
+  "platforms": [
+   "pve-manager/9.3.1/4cbab754a7da645d (running kernel: 7.0.14-35-pve)"
+  ],
+  "security": {
+   "port": "22",
+   "permitrootlogin": "without-password",
+   "pubkeyauthentication": "yes",
+   "passwordauthentication": "yes",
+   "kbdinteractiveauthentication": "no",
+   "source": "sshd -T (effective)",
+   "groups": {
+    "sudo": [
+     "tagpuno619"
+    ]
+   },
+   "fail2ban": false,
+   "crowdsec": false,
+   "auto_updates": null
+  },
+  "git": {}
+ },
+ "storage": {
+  "disks": [
+   {
+    "name": "sda",
+    "size": 500107862016,
+    "model": "CT500MX500SSD1",
+    "rota": false,
+    "parts": 3
+   }
+  ],
+  "filesystems": [
+   {
+    "mount": "/",
+    "type": "ext4",
+    "size": 473286164480,
+    "used_pct": 4,
+    "source": "/dev/sda2",
+    "ro": false
+   },
+   {
+    "mount": "/etc/pve",
+    "type": "fuse",
+    "size": 134217728,
+    "used_pct": 1,
+    "source": "/dev/fuse",
+    "ro": false
+   }
+  ],
+  "zpools": [],
+  "zfs_datasets": [],
+  "raid": [],
+  "lvm": [],
+  "net_mounts": [],
+  "exports": [],
+  "smb_shares": [],
+  "btrfs_mounts": [],
+  "backup_tools": [
+   "proxmox-backup-client",
+   "vzdump"
+  ]
+ },
+ "network": {
+  "interfaces": [
+   {
+    "name": "enp1s0f0",
+    "kind": "ether",
+    "state": "UP",
+    "addresses": []
+   },
+   {
+    "name": "vmbr0",
+    "kind": "bridge",
+    "state": "UP",
+    "addresses": [
+     "192.168.1.43/24"
+    ]
+   }
+  ],
+  "hidden_interfaces": 1,
+  "default_route": {
+   "gateway": "192.168.1.1",
+   "dev": "vmbr0"
+  },
+  "lan_cidr": "192.168.1.0/24",
+  "dns": [
+   "192.168.1.1"
+  ],
+  "search": [],
+  "listening": [
+   {
+    "proto": "tcp",
+    "port": 22,
+    "scope": "all",
+    "process": "sshd"
+   },
+   {
+    "proto": "tcp",
+    "port": 25,
+    "scope": "local",
+    "process": "master"
+   },
+   {
+    "proto": "tcp",
+    "port": 85,
+    "scope": "local",
+    "process": "pvedaemon,pvedaemon worke"
+   },
+   {
+    "proto": "tcp",
+    "port": 111,
+    "scope": "all",
+    "process": "rpcbind,systemd"
+   },
+   {
+    "proto": "udp",
+    "port": 111,
+    "scope": "all",
+    "process": "rpcbind,systemd"
+   },
+   {
+    "proto": "udp",
+    "port": 323,
+    "scope": "local",
+    "process": "chronyd"
+   },
+   {
+    "proto": "tcp",
+    "port": 3128,
+    "scope": "all",
+    "process": "spiceproxy,spiceproxy work"
+   },
+   {
+    "proto": "tcp",
+    "port": 8006,
+    "scope": "all",
+    "process": "pveproxy,pveproxy worker"
+   },
+   {
+    "proto": "tcp",
+    "port": 17574,
+    "scope": "local",
+    "process": "MainThread"
+   },
+   {
+    "proto": "tcp",
+    "port": 33655,
+    "scope": "local",
+    "process": "code-5333c1dd67"
+   },
+   {
+    "proto": "tcp",
+    "port": 46757,
+    "scope": "local",
+    "process": "codex"
+   }
+  ],
+  "listening_partial": false,
+  "firewall": {
+   "nftables": {
+    "tables": [],
+    "policies": [],
+    "rule_count": 0
+   },
+   "iptables": {
+    "policies": [
+     "INPUT ACCEPT",
+     "FORWARD ACCEPT",
+     "OUTPUT ACCEPT"
+    ],
+    "rule_count": 0,
+    "docker_chains": false
+   },
+   "pve-firewall": "Status: disabled/running"
+  },
+  "vpn": {},
+  "proxy_routes": [],
+  "certs": [],
+  "primary_ip": "192.168.1.43"
+ },
+ "virtualization": {
+  "guests": [
+   {
+    "id": 100,
+    "name": "skyserver-apps",
+    "type": "vm",
+    "status": "running",
+    "node": "orion",
+    "mem": 4294967296,
+    "template": false,
+    "tags": ""
+   }
+  ],
+  "storage": [
+   {
+    "name": "local",
+    "kind": "dir",
+    "status": "available",
+    "used": 16058327040,
+    "size": 473286164480,
+    "node": "orion"
+   }
+  ],
+  "backup_jobs": [],
+  "nodes": [
+   {
+    "name": "orion",
+    "status": "online"
+   }
+  ]
+ },
+ "k8s": {
+  "cli": null,
+  "nodes": [],
+  "workloads": [],
+  "ingress": [],
+  "exposed_svcs": [],
+  "helm": [],
+  "gitops": []
+ },
+ "systemd": {
+  "running": [
+   "nfs-blkmap",
+   "proxmox-firewall",
+   "pvefw-logger",
+   "pvescheduler",
+   "rrdcached",
+   "ssh"
+  ],
+  "base_count": 28,
+  "failed": [],
+  "timers": [
+   "etckeeper"
+  ],
+  "cron_d": [
+   "e2scrub_all",
+   "vzdump",
+   "zfsutils-linux"
+  ],
+  "user_crontab_entries": 0
+ },
+ "containers": {
+  "engine": null,
+  "containers": [],
+  "stacks": {},
+  "networks": [],
+  "volume_count": null
+ },
+ "config_as_code": {
+  "compose_files": [],
+  "ansible": false,
+  "terraform": false,
+  "terraform_cli": [],
+  "k8s_manifests": false,
+  "nix": false,
+  "etckeeper": true,
+  "env_files": 0,
+  "env_files_loose_perms": [],
+  "stacks_outside_root": []
+ },
+ "roles": {},
+ "capabilities": {
+  "HAS_SYSTEMD": true,
+  "HAS_DOCKER": false,
+  "HAS_COMPOSE": false,
+  "HAS_PODMAN": false,
+  "HAS_PROXMOX": true,
+  "HAS_LIBVIRT": false,
+  "HAS_LXD": false,
+  "HAS_K8S": false,
+  "HAS_HELM": false,
+  "HAS_ZFS": false,
+  "HAS_BTRFS": false,
+  "HAS_MDADM": false,
+  "HAS_LVM": false,
+  "HAS_NFS_SMB": false,
+  "HAS_UFW": false,
+  "HAS_FIREWALLD": false,
+  "HAS_NFTABLES": false,
+  "HAS_IPTABLES": false,
+  "HAS_NETPLAN": false,
+  "HAS_IFUPDOWN": true,
+  "HAS_NETWORKMANAGER": false,
+  "HAS_NGINX": false,
+  "HAS_CADDY": false,
+  "HAS_TRAEFIK": false,
+  "HAS_HAPROXY": false,
+  "HAS_REVERSE_PROXY": false,
+  "HAS_DNS_SERVER": false,
+  "HAS_VPN": false,
+  "HAS_TAILSCALE": false,
+  "HAS_WIREGUARD": false,
+  "HAS_MONITORING": false,
+  "HAS_BACKUP_TOOL": true,
+  "HAS_ANSIBLE": false,
+  "HAS_TERRAFORM": false,
+  "HAS_NIXOS": false,
+  "IS_UNRAID": false,
+  "IS_TRUENAS": false,
+  "IS_NAS_OS": false,
+  "HAS_APT": true,
+  "HAS_DNF": false,
+  "HAS_APK": false,
+  "HAS_PACMAN": false,
+  "HAS_GIT_REPO": false,
+  "HAS_SUDO_NOPASSWD": true
+ },
+ "risks": [
+  "SSH PasswordAuthentication yes",
+  "5 listening sockets bound to all interfaces (review exposure in network.md)"
+ ],
+ "scan_gaps": []
+}

@@ -1,0 +1,15 @@
+filters:
+  and:
+    - file.ext == "md"
+    - '!file.inFolder("Templates")'
+    - type != null
+views:
+  - type: table
+    name: All knowledge
+    order:
+      - file.name
+      - type
+      - event_time
+      - status
+      - services
+      - task_id
